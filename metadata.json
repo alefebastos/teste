@@ -1,0 +1,6 @@
+{
+  "name": "Estudo de Inglês com Flashcards",
+  "description": "Aplicativo de flashcards com repetição espaçada e áudio para ajudar no aprendizado de inglês.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
